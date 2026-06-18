@@ -231,6 +231,13 @@ nav a.active{
     color:var(--muted);
 }
 
+.group-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    margin-bottom:18px;
+}
+
 .service-card:hover{
     transform:translateY(-5px);
     box-shadow:0 10px 30px rgba(0,0,0,.08);
@@ -446,51 +453,62 @@ Sistematis dan ramah. Berikut langkah praktis yang dialami pasien dari pendaftar
 
 <br>
 
-<div class="service-grid">
+<div>
 
-<div class="service-card">
-<h3>IGD 24 Jam</h3>
-<p>Pelayanan gawat darurat buka 24 jam.</p>
+<h3 class="section-sub">Pelayanan Rawat & Darurat</h3>
+<div class="group-grid">
+    <div class="service-card">
+        <h3>IGD 24 Jam</h3>
+        <p>Pelayanan gawat darurat buka 24 jam.</p>
+    </div>
+    <div class="service-card">
+        <h3>Rawat Jalan</h3>
+        <p>Konsultasi dan pemeriksaan dokter umum.</p>
+    </div>
+    <div class="service-card">
+        <h3>Rawat Inap</h3>
+        <p>Perawatan dan observasi pasien.</p>
+    </div>
+    <div class="service-card">
+        <h3>Poli Gigi</h3>
+        <p>Pelayanan kesehatan gigi dan mulut.</p>
+    </div>
 </div>
 
-<div class="service-card">
-<h3>Rawat Jalan</h3>
-<p>Konsultasi dan pemeriksaan dokter umum.</p>
+<h3 class="section-sub">Ibu & Anak</h3>
+<div class="group-grid">
+    <div class="service-card">
+        <h3>Persalinan</h3>
+        <p>Pelayanan persalinan normal 24 jam.</p>
+    </div>
+    <div class="service-card">
+        <h3>ANC (Antenatal Care)</h3>
+        <p>Pelayanan pemeriksaan kehamilan rutin, konseling kehamilan, dan pemantauan kesehatan ibu serta janin.</p>
+    </div>
+    <div class="service-card">
+        <h3>KB (Keluarga Berencana)</h3>
+        <p>Pelayanan konseling dan suntik KB.</p>
+    </div>
 </div>
 
-<div class="service-card">
-<h3>Rawat Inap</h3>
-<p>Perawatan dan observasi pasien.</p>
+<h3 class="section-sub">Diagnostik & Penunjang</h3>
+<div class="group-grid">
+    <div class="service-card">
+        <h3>Laboratorium</h3>
+        <p>Pemeriksaan darah, urine, fungsi hati, ginjal, dan lainnya.</p>
+    </div>
+    <div class="service-card">
+        <h3>EKG</h3>
+        <p>Pemeriksaan elektrokardiogram untuk evaluasi jantung.</p>
+    </div>
 </div>
 
-<div class="service-card">
-<h3>Persalinan</h3>
-<p>Pelayanan ibu hamil dan persalinan.</p>
-</div>
-
-<div class="service-card">
-<h3>Laboratorium</h3>
-<p>Pemeriksaan darah, urine, fungsi hati, ginjal dan lainnya.</p>
-</div>
-
-<div class="service-card">
-<h3>Poli Gigi</h3>
-<p>Pelayanan kesehatan gigi dan mulut.</p>
-</div>
-
-<div class="service-card">
-<h3>KB (Keluarga Berencana)</h3>
-<p>Pelayanan konseling dan Suntik KB.</p>
-</div>
-
-<div class="service-card">
-<h3>EKG</h3>
-<p>Pemeriksaan elektrokardiogram untuk evaluasi jantung.</p>
-</div>
-
-<div class="service-card">
-<h3>Fisioterapi</h3>
-<p>Terapi fisik untuk pemulihan dan rehabilitasi.</p>
+<h3 class="section-sub">Terapi & Rehabilitasi</h3>
+<div class="group-grid">
+    <div class="service-card">
+        <h3>Fisioterapi</h3>
+        <p>Terapi fisik untuk pemulihan dan rehabilitasi.</p>
+    </div>
 </div>
 
 </div>
