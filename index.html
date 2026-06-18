@@ -219,6 +219,7 @@ nav a.active{
     padding:25px;
     border-radius:20px;
     box-shadow:0 5px 20px rgba(0,0,0,.05);
+    transition: transform .3s, box-shadow .3s;
 }
 
 .service-card h3{
@@ -228,6 +229,11 @@ nav a.active{
 
 .service-card p{
     color:var(--muted);
+}
+
+.service-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
 }
 
 /* DOKTER */
@@ -247,7 +253,13 @@ nav a.active{
     border-radius:20px;
     padding:25px;
     box-shadow:0 5px 20px rgba(0,0,0,.05);
+    transition: transform .3s, box-shadow .3s;
     text-align:center;
+}
+
+.doctor:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
 }
 
 .avatar{
@@ -391,7 +403,7 @@ ramah, cepat, dan terpercaya.
 <section class="flow-section">
 
 <h2 class="section-title">
-✓ Alur Pelayanan Pasien
+✓ Alur Pelayanan Pasien Rawat Jalan
 </h2>
 
 <p class="section-sub">
@@ -485,6 +497,43 @@ Sistematis dan ramah. Berikut langkah praktis yang dialami pasien dari pendaftar
 
 </section>
 
+<section class="featured-services" id="unggulan">
+
+<h2 class="section-title">Pelayanan Unggulan</h2>
+
+<p class="section-sub">Layanan khusus yang menjadi keunggulan Klinik Shafa.</p>
+
+<div class="service-grid">
+
+<div class="service-card">
+<h3>Kunjungan Rumah Pasca-ranap</h3>
+<p>Pelayanan kunjungan ke rumah bagi pasien setelah menjalani rawat inap, meliputi pemeriksaan lanjutan, pemberian obat, dan edukasi perawatan di rumah.</p>
+</div>
+
+<div class="service-card">
+<h3>Infus Stamina</h3>
+<p>Pemberian infus untuk pemulihan tenaga dan hidrasi sesuai indikasi medis dan pengawasan tenaga kesehatan.</p>
+</div>
+
+<div class="service-card">
+<h3>Pemberian Makanan Gratis untuk Penjaga Pasien selama Bulan Ramadan</h3>
+<p>Menyediakan makanan gratis bagi pendamping/penjaga pasien selama bulan Ramadan sebagai bentuk dukungan sosial.</p>
+</div>
+
+<div class="service-card">
+<h3>Ambulans Gratis untuk Pengangkutan Jenazah bagi Masyarakat Sekitar</h3>
+<p>Layanan ambulans tanpa biaya untuk pengangkutan jenazah warga sekitar sesuai ketentuan dan koordinasi dengan pihak keluarga.</p>
+</div>
+
+<div class="service-card">
+<h3>Terapi Air Zamzam</h3>
+<p>Terapi pendukung yang memanfaatkan air Zamzam sesuai pedoman dan persetujuan pasien; dilakukan dengan penjabaran tujuan serta catatan medis.</p>
+</div>
+
+</div>
+
+</section>
+
 <section class="doctors" id="dokter">
 
 <h2 class="section-title">Jadwal Dokter</h2>
@@ -560,6 +609,13 @@ Rabu<br>
 <p><b>Alamat:</b> Balegondo, Trosono, Kecamatan Parang, Kabupaten Magetan</p>
 <p><b>Telepon:</b> 085257119666</p>
 <p><b>Email:</b> shafaklinik@gmail.com</p>
+<p><b>Lokasi (Google Maps):</b> <a href="https://maps.app.goo.gl/qJhVAk8a2S1exsto9" target="_blank" rel="noopener noreferrer" class="map-link">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#065f46" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:middle;margin-right:8px;">
+        <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"></path>
+        <circle cx="12" cy="10" r="2"></circle>
+    </svg>
+    Buka di Google Maps
+</a></p>
 
 <a href="https://wa.me/6285257119666" class="btn">
 Chat WhatsApp
